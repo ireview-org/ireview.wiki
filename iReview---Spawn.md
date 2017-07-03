@@ -1,13 +1,13 @@
 # Initial Thoughts
 Author - Tushar Ashu
 
-## Where is this requried ?
+### Where is this requried ?
 
-## Why is this required ?
+### Why is this required ?
 
-## How will this help ?
+### How will this help ?
 
-## What do we save ?
+### What do we save ?
 
-## Are there any other benefits ? 
+### Are there any other benefits ? 
 
